@@ -1,4 +1,12 @@
-# FASTA Parser & Sequence Database
+## FASTA Parser and Database Storage
+
+**Project Status: Archived — Earlier Experiment**
+
+An early Python project exploring FASTA file parsing and sequence storage using a database.
+
+Its core functionality has since been incorporated into my more comprehensive
+
+This repository is retained for historical reference and is no longer actively maintained.
 
 ## Description
 This project parses multi-FASTA files and stores the sequences in a SQLite database for easy management and retrieval.  
